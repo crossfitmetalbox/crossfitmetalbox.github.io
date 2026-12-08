@@ -40,5 +40,19 @@
         "date": "7 dec - 11 dec",
         "displayStart": "2026-10-20",
         "displayEnd": "2026-12-20"
+    },
+    {
+        "title": "Julschema",
+        "subtitle": "clean & jerks, overhead squats, row, clusters",
+        "date": "21 dec - 10 jan",
+        "displayStart": "2026-10-20",
+        "displayEnd": "2027-01-10"
+    },
+    {
+        "title": "The Seven",
+        "subtitle": "fira in nyåret",
+        "date": "31 dec",
+        "displayStart": "2026-10-20",
+        "displayEnd": "2026-12-31"
     }
 ]
